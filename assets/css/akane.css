@@ -242,3 +242,38 @@ h1{
     }
 }
 
+.akane-history {
+    box-sizing: border-box;
+    max-width: 800px;
+    margin: 28px auto;
+    padding: clamp(16px, 4vw, 32px);
+    background: #211018f2;
+    border: 1px solid #ae6676;
+    border-radius: 8px;
+}
+.akane-history h1, .akane-history h2 {
+    margin: 12px 0;
+    color: #f1ce74;
+    text-align: left;
+    font-size: 1.6rem;
+}
+.history-list {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 18px;
+}
+.history-list li {
+    display: grid;
+    grid-template-columns: 7em minmax(0, 1fr);
+    gap: 4px 12px;
+    padding: 10px 0;
+    line-height: 1.65;
+    border-bottom: 1px solid #754554;
+    overflow-wrap: anywhere;
+}
+.history-list time { color: #f2dba8; }
+.akane-history a { color: #fff; text-decoration: none; }
+.akane-history a:hover, .akane-history a:focus-visible { color: #ffd38d; text-decoration: underline; }
+@media (max-width: 600px) {
+    .history-list li { grid-template-columns: 1fr; }
+}
