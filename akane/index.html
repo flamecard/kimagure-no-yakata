@@ -22,9 +22,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>更科朱音 | 気まぐれの館</title>
 
-    <link rel="stylesheet" href="../assets/css/akane.css?v=20261206">
+    <link rel="stylesheet" href="../assets/css/akane.css?v=20261206-thumbnails">
     <link rel="stylesheet" href="../assets/css/mobile.css?v=20261007">
     <link rel="stylesheet" href="../assets/css/logo-links.css?v=20261009">
+    <script defer src="../assets/js/video-thumbnails.js?v=20261206b"></script>
 </head>
 
 <body class="akane-page">
@@ -40,7 +41,9 @@
         <section class="akane-video-section" id="recommended-video" aria-labelledby="recommended-video-title">
             <h2 id="recommended-video-title"><span class="text-unit">オススメ動画</span></h2>
             <div class="movie-area">
-                <iframe loading="lazy" src="https://www.youtube.com/embed/CX_C5QVDYVo" title="【オリジナル曲】忍ぶれど｜更科朱音" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <a class="video-thumbnail" href="https://www.youtube.com/watch?v=CX_C5QVDYVo" target="_blank" rel="noopener" aria-label="【オリジナル曲】忍ぶれどをYouTubeで見る">
+                    <img src="https://i.ytimg.com/vi/CX_C5QVDYVo/maxresdefault.jpg" alt="【オリジナル曲】忍ぶれどのサムネイル" loading="lazy" width="1280" height="720">
+                </a>
             </div>
             <p><a href="https://www.youtube.com/watch?v=CX_C5QVDYVo" target="_blank" rel="noopener">忍ぶれどをYouTubeで見る ↗</a></p>
         </section>
@@ -48,7 +51,9 @@
         <section class="akane-video-section" id="latest-video" aria-labelledby="latest-video-title">
             <h2 id="latest-video-title"><span class="text-unit">最新動画</span></h2>
             <div class="movie-area">
-                <iframe loading="lazy" src="https://www.youtube.com/embed/videoseries?list=UULFKq6TM9RgIOD_G0y60uECCA" title="更科朱音の最新動画" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <a class="video-thumbnail" data-youtube-latest="akane" href="https://www.youtube.com/watch?v=gOUayM_MZmE" target="_blank" rel="noopener" aria-label="【Lyric MV】朝焼けと鬼ごっこをYouTubeで見る">
+                    <img src="https://i.ytimg.com/vi/gOUayM_MZmE/maxresdefault.jpg" alt="【Lyric MV】朝焼けと鬼ごっこのサムネイル" loading="lazy" width="1280" height="720">
+                </a>
             </div>
             <p><a href="https://www.youtube.com/@sarashinaakane/videos" target="_blank" rel="noopener">YouTubeで動画一覧を見る ↗</a></p>
         </section>
@@ -66,7 +71,7 @@
         <section class="akane-history" id="history" aria-labelledby="history-title">
             <h2 id="history-title">更新履歴</h2>
             <ul class="history-list">
-                <li><time datetime="2026-12-06">2026/12/06</time><span>「オススメ動画」「最新動画」欄を追加</span></li>
+                <li><time datetime="2026-12-06">2026/12/06</time><span>「オススメ動画」「最新動画」欄を追加，サムネイルからYouTubeへ移動できるように変更</span></li>
                 <li><time datetime="2026-12-05">2026/12/05</time><span>ショートを公開　<a href="https://www.youtube.com/shorts/8rTJ-txhO5w">朝焼けと鬼ごっこ</a></span></li>
                 <li><time datetime="2026-12-05">2026/12/05</time><span>Lyric MVを公開　<a href="https://www.youtube.com/watch?v=gOUayM_MZmE">朝焼けと鬼ごっこ</a></span></li>
             </ul>
@@ -87,3 +92,4 @@
     </main>
 </body>
 </html>
+

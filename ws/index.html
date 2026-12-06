@@ -24,7 +24,7 @@
     <title>気まぐれの館 ヴァイスシュヴァルツ部</title>
 
     <link rel="stylesheet" href="../assets/css/style.css?v=webp-20261018">
-    <link rel="stylesheet" href="../assets/css/ws.css?v=20261118-history2">
+    <link rel="stylesheet" href="../assets/css/ws.css?v=20261206-thumbnails">
     <link rel="stylesheet" href="../assets/css/mobile.css?v=20261007">
 <style>
     @media screen and (min-width: 769px) {
@@ -37,6 +37,7 @@
     }
 </style>
     <link rel="stylesheet" href="../assets/css/logo-links.css?v=20261009">
+    <script src="../assets/js/video-thumbnails.js?v=20261206b" defer></script>
 </head>
 <body>
   <main class="ws-room">
@@ -57,27 +58,30 @@
   <p><span class="text-unit">まずはこちらの動画を</span><span class="text-unit">ご覧ください．</span><br class="punctuation-break"><span class="text-unit">気まぐれの館</span><span class="text-unit">ヴァイスシュヴァルツ部を</span><br class="desktop-break"><span class="text-unit">代表する一本です．</span><br class="punctuation-break"></p>
 
   <div class="video-box">
-    <iframe loading="lazy"
-      src="https://www.youtube.com/embed/3Z8DivIPJ9k"
-      title="オススメ動画"
-      frameborder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-    </iframe>
+    <a class="video-thumbnail"
+      href="https://www.youtube.com/watch?v=3Z8DivIPJ9k"
+      target="_blank" rel="noopener"
+      aria-label="ヴァイスシュヴァルツ部のオススメ動画をYouTubeで見る">
+      <img src="https://i.ytimg.com/vi/3Z8DivIPJ9k/maxresdefault.jpg"
+        alt="ヴァイスシュヴァルツ部のオススメ動画のサムネイル"
+        loading="lazy" width="1280" height="720">
+      <span class="video-thumbnail-label" aria-hidden="true">YouTubeで見る ↗</span>
+    </a>
   </div>
 </section>
 
 <section class="ws-section" id="latest-video" aria-labelledby="latest-video-title">
   <h2 id="latest-video-title"><span class="text-unit">最新動画</span></h2>
   <div class="video-box">
-    <iframe loading="lazy"
-      src="https://www.youtube.com/embed/videoseries?list=UULFZMHOX-lMpAG3DbKSsgy42w"
-      title="気まぐれの館ヴァイスシュヴァルツ部の最新動画"
-      referrerpolicy="strict-origin-when-cross-origin"
-      frameborder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-    </iframe>
+    <a class="video-thumbnail" data-youtube-latest="ws"
+      href="https://www.youtube.com/watch?v=sfEkciFB9OQ"
+      target="_blank" rel="noopener"
+      aria-label="GA文庫 vs ガールズ＆パンツァーをYouTubeで見る">
+      <img src="https://i.ytimg.com/vi/sfEkciFB9OQ/maxresdefault.jpg"
+        alt="GA文庫 vs ガールズ＆パンツァーのサムネイル"
+        loading="lazy" width="1280" height="720">
+      <span class="video-thumbnail-label" aria-hidden="true">YouTubeで見る ↗</span>
+    </a>
   </div>
   <p><a href="https://www.youtube.com/@kimagure-yakata/videos" target="_blank" rel="noopener">YouTubeで動画一覧を見る ↗</a></p>
 </section>
@@ -119,9 +123,9 @@
     <section class="ws-section" id="history">
       <h2><span class="text-unit">更新履歴</span></h2>
       <ul class="ws-history-list">
+        <li><time datetime="2026-12-06">2026/12/06</time><span>動画をサムネイル表示に変更，クリックでYouTubeへ移動</span></li>
         <li><time datetime="2026-11-29">2026/11/29</time><span>対戦動画を公開　<a href="https://www.youtube.com/watch?v=sfEkciFB9OQ"><span class="text-unit">GA文庫</span> vs <span class="text-unit">ガールズ＆パンツァー</span></a></span></li>
         <li><time datetime="2026-11-20">2026/11/20</time><span>対戦動画を公開　<a href="https://www.youtube.com/watch?v=8-NDwh6QQhk"><span class="text-unit">Angel Beats!</span> vs <span class="text-unit">ステラソラ</span></a></span></li>
-        <li><time datetime="2026-11-18">2026/11/18</time><span>「最新動画」欄を追加</span></li>
       </ul>
       <p class="ws-history-more"><a href="./history.html">更新履歴一覧を見る</a></p>
     </section>
@@ -141,3 +145,4 @@
   </main>
 </body>
 </html>
+
