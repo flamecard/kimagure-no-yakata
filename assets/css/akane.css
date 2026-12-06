@@ -277,3 +277,49 @@ h1{
 @media (max-width: 600px) {
     .history-list li { grid-template-columns: 1fr; }
 }
+
+/* 動画欄はWS部と同じ順序・カード構成にそろえる */
+.akane-video-section {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    padding: 25px;
+    background: rgba(20,20,20,.65);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 15px;
+}
+.akane-video-section h2 {
+    margin: 0;
+    padding-left: 10px;
+    border-left: 5px solid #B70000;
+    color: #f1ce74;
+    font-size: 1.6rem;
+}
+.akane-video-section .movie-area {
+    box-sizing: border-box;
+    max-width: none;
+    margin: 20px 0 0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.akane-video-section p {
+    margin: 16px 0 0;
+    line-height: 1.8;
+}
+.akane-video-section a {
+    color: #fff;
+    text-decoration: none;
+}
+.akane-video-section a:hover,
+.akane-video-section a:focus-visible {
+    color: #ffd38d;
+    text-decoration: underline;
+}
+@media (max-width: 768px) {
+    .akane-video-section {
+        margin-bottom: 16px;
+        padding: 20px 16px;
+    }
+}
