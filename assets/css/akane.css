@@ -269,13 +269,31 @@ h1{
     padding: 10px 0;
     line-height: 1.65;
     border-bottom: 1px solid #754554;
-    overflow-wrap: anywhere;
+    overflow-wrap: normal;
+    word-break: normal;
+    line-break: strict;
 }
-.history-list time { color: #f2dba8; }
+.akane-history .history-list li { text-wrap: wrap; }
+.history-list time { color: #f2dba8; white-space: nowrap; }
+.history-entry { min-width: 0; }
+.history-video { margin-inline-start: .5em; }
+.history-mobile-break { display: none; }
 .akane-history a { color: #fff; text-decoration: none; }
 .akane-history a:hover, .akane-history a:focus-visible { color: #ffd38d; text-decoration: underline; }
-@media (max-width: 600px) {
-    .history-list li { grid-template-columns: 1fr; }
+@media (max-width: 768px) {
+    .history-list li { grid-template-columns: minmax(0, 1fr); }
+    .history-label { display: block; }
+    .history-video { display: block; margin: 2px 0 0; }
+    .history-phrase {
+        display: inline-block;
+        max-width: 100%;
+        vertical-align: top;
+        white-space: normal;
+        overflow-wrap: break-word;
+        word-break: normal;
+        line-break: strict;
+    }
+    .history-mobile-break { display: initial; }
 }
 
 /* 動画欄はWS部と同じ順序・カード構成にそろえる */
